@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*_style/
+studies/*
+!studies/README.txt

@@ -1,0 +1,21 @@
+{
+  "name": "analyze-style",
+  "owner": {
+    "name": "gthotla"
+  },
+  "metadata": {
+    "description": "Study the style of YouTube channels, videos and thumbnails",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "analyze-style",
+      "description": "Measures how a YouTube channel, a video or thumbnails are made and writes a style guide that any agent can follow.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/analyze-style"
+      ]
+    }
+  ]
+}

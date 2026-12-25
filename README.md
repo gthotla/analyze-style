@@ -1,0 +1,69 @@
+# Analyze Style
+
+Give an AI agent a YouTube channel, a video or some thumbnails. It measures how they are made and writes a **style guide** that any other agent can follow to make new work in the same style.
+
+It is one skill in the open [Agent Skills](https://agentskills.io) format, so it works in Claude and in other agents that support skills.
+
+## Install
+
+You need [Python 3.10 or newer](https://www.python.org/downloads/), and [ffmpeg](https://ffmpeg.org/download.html) for videos (Windows: `winget install Gyan.FFmpeg`, macOS: `brew install ffmpeg`).
+
+**Claude Code**
+
+```
+/plugin marketplace add gthotla/analyze-style
+/plugin install analyze-style@analyze-style
+```
+
+**Claude app:** download [dist/analyze-style.skill](dist/analyze-style.skill) and add it where you manage your skills.
+
+**Any other agent:** copy the folder `skills/analyze-style` into your agent's skills folder. Or clone this repository and open it; `AGENTS.md` tells the agent what to do.
+
+The Python packages, once:
+
+```
+python -m pip install -r skills/analyze-style/scripts/requirements.txt
+```
+
+## Use it
+
+Write for example:
+
+- "Analyze this channel: LINK"
+- "Analyze this video: film.mp4"
+- "How is this video cut?"
+- "Analyze these thumbnails" (with the pictures or their folder)
+- "Do a complete analysis of LINK, the videos are in this folder"
+
+| Mode | You give | You learn |
+|---|---|---|
+| Channel | channel link | kinds of videos, subjects, title formulas, views, upload rhythm |
+| Video | video file | cuts, moves, colours, type, layout, captions, build |
+| Cuts | video file | number and length of shots, rhythm, what triggers a cut |
+| Thumbnails | pictures or links | types, words, faces, colours, layout, what strong ones share |
+| Complete | channel link and 2 to 4 video files | all of it |
+
+The result is a folder `NAME_style/`. Hand `STYLE_GUIDE.md` to any agent:
+
+> Read STYLE_GUIDE.md and make a thumbnail about SUBJECT in this style.
+
+## Good to know
+
+- A YouTube link alone gives title, views and thumbnail. For exact cuts the agent needs the video file.
+- It measures loudness and pauses, but cannot describe music.
+- Copy the style, not the maker's logo, face, footage or texts. The saved originals are for study only.
+
+## What is where
+
+| Path | What |
+|---|---|
+| `skills/analyze-style/SKILL.md` | the instructions, with the five modes |
+| `skills/analyze-style/references/` | how to study a channel, a video and thumbnails |
+| `skills/analyze-style/assets/` | the empty style guide |
+| `skills/analyze-style/scripts/study.py` | the measuring script; it also works on its own: `python study.py --help` |
+| `dist/analyze-style.skill` | the skill as one file |
+| `studies/` | your results, if you work in this folder (never uploaded with git) |
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
