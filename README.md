@@ -4,6 +4,25 @@ Give an AI agent a YouTube channel, a video or some thumbnails. It measures how 
 
 It is one skill in the open [Agent Skills](https://agentskills.io) format, so it works in Claude and in other agents that support skills.
 
+## What a study looks like
+
+These boards take apart a Short from my own channel, Bug Report Telugu. They come from the study this skill grew out of.
+
+![Where things go on the screen: brand bar, title, main picture, captions, quiet zone](docs/example/layout.jpg)
+
+| Colours, font and tiles | Every sound and background on one line |
+|---|---|
+| ![Colours with their hex values and jobs, the font, the letter tiles](docs/example/colours.jpg) | ![Timeline of 33 seconds with 229 sounds](docs/example/timeline.jpg) |
+
+<details>
+<summary>The whole Short, scene by scene, and two covers in the same style</summary>
+
+![Seven frames from each of the eight scenes](docs/example/scenes.jpg)
+
+<img src="docs/example/cover-1.jpg" width="300" alt="Cover: ZERO INVESTORS, HOW?"> <img src="docs/example/cover-2.jpg" width="300" alt="Cover: FOR GARBAGE, AN APP?">
+
+</details>
+
 ## Install
 
 You need [Python 3.10 or newer](https://www.python.org/downloads/), and [ffmpeg](https://ffmpeg.org/download.html) for videos (Windows: `winget install Gyan.FFmpeg`, macOS: `brew install ffmpeg`).
@@ -73,4 +92,4 @@ The result is a folder `NAME_style/`. Hand `STYLE_GUIDE.md` to any agent:
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). The pictures in `docs/example/` are not part of it: the photos and press cuttings in them belong to their makers.
