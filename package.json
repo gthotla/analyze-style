@@ -1,0 +1,16 @@
+{
+  "name": "analyze-style",
+  "version": "1.0.0",
+  "description": "Agent skill: study the style of a YouTube channel, a video or thumbnails and write a style guide any agent can follow",
+  "keywords": ["agent-skills", "claude-skills", "skill", "youtube", "video-editing", "thumbnails", "style-guide"],
+  "license": "MIT",
+  "author": "gthotla",
+  "homepage": "https://github.com/gthotla/analyze-style#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/gthotla/analyze-style.git" },
+  "bugs": { "url": "https://github.com/gthotla/analyze-style/issues" },
+  "type": "module",
+  "bin": { "analyze-style": "bin/cli.mjs" },
+  "files": ["bin", "skills"],
+  "engines": { "node": ">=18" },
+  "publishConfig": { "access": "public" }
+}

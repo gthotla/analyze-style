@@ -8,7 +8,13 @@ It is one skill in the open [Agent Skills](https://agentskills.io) format, so it
 
 You need [Python 3.10 or newer](https://www.python.org/downloads/), and [ffmpeg](https://ffmpeg.org/download.html) for videos (Windows: `winget install Gyan.FFmpeg`, macOS: `brew install ffmpeg`).
 
-**Claude Code**
+**With npx** (needs [Node.js](https://nodejs.org)), for Claude Code, Codex, Cursor and others:
+
+```
+npx skills add gthotla/analyze-style
+```
+
+**Claude Code, as a plugin**
 
 ```
 /plugin marketplace add gthotla/analyze-style
@@ -61,6 +67,7 @@ The result is a folder `NAME_style/`. Hand `STYLE_GUIDE.md` to any agent:
 | `skills/analyze-style/references/` | how to study a channel, a video and thumbnails |
 | `skills/analyze-style/assets/` | the empty style guide |
 | `skills/analyze-style/scripts/study.py` | the measuring script; it also works on its own: `python study.py --help` |
+| `bin/cli.mjs`, `package.json` | the installer |
 | `dist/analyze-style.skill` | the skill as one file |
 | `studies/` | your results, if you work in this folder (never uploaded with git) |
 
