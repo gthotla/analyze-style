@@ -6,7 +6,7 @@ It is one skill in the open [Agent Skills](https://agentskills.io) format, so it
 
 ## What a study looks like
 
-These boards take apart a Short from my own channel, Bug Report Telugu. They come from the study this skill grew out of.
+These boards take apart a Short from my own channel, Bug Report Telugu. They come from the study this skill grew out of. [Picture credits](docs/example/CREDITS.md).
 
 ![Where things go on the screen: brand bar, title, main picture, captions, quiet zone](docs/example/layout.jpg)
 
@@ -92,4 +92,4 @@ The result is a folder `NAME_style/`. Hand `STYLE_GUIDE.md` to any agent:
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). The pictures in `docs/example/` are not part of it: the photos and press cuttings in them belong to their makers.
+MIT, see [LICENSE](LICENSE). The pictures in `docs/example/` are not part of it: the photos and press cuttings in them belong to their makers, see the [credits](docs/example/CREDITS.md).
